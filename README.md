@@ -11,7 +11,7 @@ Knapp (J. Integer Seq. 2013) proved 2 <= d <= n - 8. The paper proves the remain
 
 ## Files
 
-- `main.tex`, `main.pdf`: the paper.
+- `main.tex`, [`main.pdf`](main.pdf): the paper.
 - `check_greedy_sequences.py`: the checks listed in the Data and code availability section of the paper. Python 3, standard library only.
 
 ```
